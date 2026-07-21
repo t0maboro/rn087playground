@@ -5,7 +5,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 const Stack = createNativeStackNavigator();
 
-function HomeScreen({ navigation }: any) {
+function HomeScreen({ navigation }) {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Home Screen</Text>
@@ -17,7 +17,7 @@ function HomeScreen({ navigation }: any) {
   );
 }
 
-function DetailsScreen({ navigation }: any) {
+function DetailsScreen({ navigation }) {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Details Screen</Text>
